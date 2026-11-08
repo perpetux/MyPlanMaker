@@ -94,7 +94,7 @@ The language follows the browser the first time; you can change it from the ⋯ 
   say «TUTTE OK»). They run on GitHub at every push.
 - **Portable for Windows**: `sh windows/crea-portable.sh` builds the zip with embeddable Python.
 
-The source code (names and comments) and the design notes in `docs/PIANO.md` are in Italian.
+The source code (names and comments) is in Italian.
 
 The rules for screws, sag and stability are **indicative**: they help you not to forget anything, but always check
 with your own experience before drilling.
