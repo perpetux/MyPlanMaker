@@ -1,0 +1,23 @@
+# Tag v* -> pre-release on GitHub with the Windows portable attached.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Portable
+        run: sh windows/crea-portable.sh
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=$(cat windows/VERSIONE)
+          [ "v$VER" = "$GITHUB_REF_NAME" ] || { echo "windows/VERSIONE ($VER) does not match $GITHUB_REF_NAME"; exit 1; }
+          awk -v v="## $VER " 'index($0,v)==1{on=1;next} /^## /{if(on)exit} on' CHANGELOG.md > note.md
+          gh release create "$GITHUB_REF_NAME" --prerelease --title "MyPlanMaker $VER" --notes-file note.md \
+            "dist/MyPlanMaker-portable-$VER.zip"

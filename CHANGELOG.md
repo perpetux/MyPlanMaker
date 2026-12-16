@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.0-alpha.2 — 2026-12-16
+- New license: all rights reserved (the code stays public to read).
+- The composer opened from the start screen names the new project after the cabinet.
+
 ## 0.18.0-alpha.1 — 2026-11-03
 **Columns, modules side by side and desks in the composer.**
 - **Columns**: “+ Column” splits a cabinet in width (e.g. drawers on the left, doors on the right), each column with
