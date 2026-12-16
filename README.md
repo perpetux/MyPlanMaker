@@ -100,4 +100,4 @@ The rules for screws, sag and stability are **indicative**: they help you not to
 with your own experience before drilling.
 
 ## License
-All rights reserved, see [LICENSE](LICENSE). Versions published up to 16 December 2026 remain MIT. Libraries included in `web/vendor/`: three.js (MIT), manifold-3d (Apache-2.0).
+All rights reserved, see [LICENSE](LICENSE). Libraries included in `web/vendor/`: three.js (MIT), manifold-3d (Apache-2.0).
